@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <title>My Playground</title>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <h1 id="greeting">Hello, world!</h1>
+        <button id="btn">Click me</button>
+        <script src="script.js"></script>
+    </body>
+</html>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accounting Studio — Бухгалтерия и обучение</title>
+  <meta name="description" content="Бухгалтерское сопровождение ИП и ТОО, обучение бухгалтерии и 1С 8.3 в Казахстане.">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      color: #173b43;
+      background: #f7f9f8;
+      line-height: 1.6;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 8%;
+      background: white;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #173b43;
+      margin-left: 25px;
+      font-size: 14px;
+    }
+
+    .hero {
+      padding: 100px 8%;
+      background: #eaf1ef;
+    }
+
+    .hero-label {
+      color: #548077;
+      font-weight: bold;
+      font-size: 13px;
+      letter-spacing: 2px;
+    }
+
+    h1 {
+      font-size: clamp(36px, 5vw, 58px);
+      max-width: 750px;
+      line-height: 1.15;
+      margin: 25px 0;
+    }
+
+    .hero p {
+      max-width: 570px;
+      color: #53666a;
+      font-size: 18px;
+    }
+
+    .button {
+      display: inline-block;
+      background: #173b43;
+      color: white;
+      padding: 15px 30px;
+      border-radius: 6px;
+      text-decoration: none;
+      margin-top: 30px;
+      cursor: pointer;
+    }
+
+    section {
+      padding: 75px 8%;
+    }
+
+    .section-title {
+      font-size: 34px;
+      margin-bottom: 35px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 25px;
+    }
+
+    .card {
+      background: white;
+      padding: 35px;
+      border-radius: 12px;
+      border: 1px solid #e3eae7;
+    }
+
+    .card h3 {
+      font-size: 22px;
+      margin-bottom: 15px;
+    }
+
+    .card p {
+      color: #667579;
+      margin-bottom: 20px;
+    }
+
+    .card a {
+      color: #39796c;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .about {
+      background: #eaf1ef;
+    }
+
+    .contact {
+      background: white;
+      text-align: center;
+    }
+
+    footer {
+      padding: 30px 8%;
+      text-align: center;
+      background: #173b43;
+      color: white;
+      font-size: 13px;
+    }
+
+    @media (max-width: 700px) {
+      header {
+        padding: 20px 5%;
+      }
+
+      nav {
+        display: none;
+      }
+
+      .hero {
+        padding: 65px 6%;
+      }
+
+      section {
+        padding: 55px 6%;
+      }
+
+      .cards {
+        grid-template-columns: 1fr;
+      }
+
+      .section-title {
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">ACCOUNTING STUDIO</div>
+
+  <nav>
+    <a href="#services">Услуги</a>
+    <a href="#school">Обучение</a>
+    <a href="#about">Обо мне</a>
+    <a href="#contacts">Контакты</a>
+  </nav>
+</header>
+
+<main>
+
+  <div class="hero">
+    <div class="hero-label">
+      БУХГАЛТЕРИЯ И ОБУЧЕНИЕ В КАЗАХСТАНЕ
+    </div>
+
+    <h1>Бухгалтерия, в которой всё под контролем.</h1>
+
+    <p>
+      Бухгалтерское сопровождение бизнеса,
+      практическое обучение бухгалтерии
+      и работа в 1С 8.3 с нуля.
+    </p>
+
+    <a class="button" href="#contacts">
+      Оставить заявку
+    </a>
+  </div>
+
+  <section id="services">
+    <h2 class="section-title">Бухгалтерские услуги</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>ИП и ТОО</h3>
+        <p>
+          Комплексное бухгалтерское сопровождение,
+          налоговый и кадровый учёт.
+        </p>
+        <a href="#contacts">Подробнее →</a>
+      </div>
+
+      <div class="card">
+        <h3>Налоговая отчётность</h3>
+        <p>
+          Подготовка и сдача налоговой отчётности,
+          расчёт налогов и проверка учёта.
+        </p>
+        <a href="#contacts">Подробнее →</a>
+      </div>
+
+      <div class="card">
+        <h3>Зарплата и кадры</h3>
+        <p>
+          Начисление заработной платы,
+          кадровые документы и социальные платежи.
+        </p>
+        <a href="#contacts">Подробнее →</a>
+      </div>
+
+      <div class="card">
+        <h3>Настройка 1С и консультация</h3>
+        <p>
+          Настройка 1С, консультация по учёту,
+          работа с iiko и Paloma365.
+        </p>
+        <a href="#contacts">Подробнее →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="school">
+    <h2 class="section-title">Онлайн-школа бухгалтерии</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>Бухгалтерия с нуля</h3>
+        <p>
+          Начни изучать бухгалтерский учёт
+          даже без опыта и специальных знаний.
+        </p>
+        <a href="#contacts">Записаться →</a>
+      </div>
+
+      <div class="card">
+        <h3>Практика в 1С 8.3</h3>
+        <p>
+          Первичные документы, банк,
+          поступления, реализации и проводки.
+        </p>
+        <a href="#contacts">Записаться →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <h2 class="section-title">Обо мне</h2>
+
+    <p>
+      Практикующий бухгалтер.
+      Помогаю предпринимателям систематизировать
+      учёт, а начинающим специалистам освоить
+      бухгалтерию на практике.
+    </p>
+  </section>
+
+  <section class="contact" id="contacts">
+    <h2 class="section-title">Давайте работать вместе</h2>
+
+    <p>
+      Оставьте заявку на бухгалтерское сопровождение
+      или обучение.
+    </p>
+
+    <a class="button"
+       href="https://wa.me/77074338359"
+       target="_blank">
+      Написать в WhatsApp
+    </a>
+  </section>
+
+</main>
+
+<footer>
+  © 2026 Accounting Studio. Казахстан.
+</footer>
+
+</body>
+</html>
